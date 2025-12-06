@@ -1,0 +1,1509 @@
+[
+  {
+  "name": "The Fool",
+  "upright": "The Fool upright shines a radiant light on your path, inviting you to embrace new beginnings and trust the journey ahead. Today is about courage, curiosity, and opening your heart to adventure.",
+  "reversed": "The Fool reversed whispers that hesitation or fear may be holding you back. Take a moment to reflect and notice the subtle signs guiding your next step before moving forward.",
+  "image": "img/fool.jpeg",
+  "arcana": "Major",
+  "back": "img/cardback3.jpeg",
+  "love": {
+    "upright": "Your heart is ready to leap into new experiences. Watch for butterflies, sparks, or unexpected encounters—they are gentle nudges guiding you toward connection. Trust your intuition and embrace the joy of love’s possibilities.",
+    "reversed": "Hesitation or fear may cloud your heart’s journey. Pause and reflect, noticing subtle signs like repeated numbers or dreams. Your openness is your strength—trust yourself when you’re ready to step forward."
+  },
+  "finance": {
+    "upright": "A fresh opportunity may appear, inviting curiosity and boldness. Look for signs in messages, tools, or new ventures. Embrace your creativity and take inspired action toward growth.",
+    "reversed": "Now is a time for caution. Don’t rush decisions, and pay attention to repeating signs or small warnings. Careful discernment will prevent mistakes and keep your path steady."
+  },
+  "person": {
+    "upright": "This person feels drawn to your energy and openness. Notice subtle synchronicities, small gestures, or messages—they may be guiding you toward meaningful connection.",
+    "reversed": "Signals from this person may feel unclear. Observe interactions carefully and trust your intuition. Clarity will come with patience and mindful attention."
+  }
+},
+  {
+  "name": "The Magician",
+  "upright": "The Magician upright radiates a powerful message: you have everything you need to manifest your desires. Today, your energy is aligned with creativity and action. Trust your skills and inner guidance—they are your tools for success.",
+  "reversed": "The Magician reversed warns of misaligned intentions or clouded judgment. Pause and reflect before acting, and be mindful of illusions or overconfidence.",
+  "image": "img/magician.jpeg",
+  "arcana": "Major",
+  "back": "img/cardback3.jpeg",
+  "love": {
+    "upright": "You have all the tools to create meaningful connections. Watch for small gifts, messages, or synchronicities that hint at romance. Trust your inner magic—love is in your hands, and your confidence draws the right energy toward you.",
+    "reversed": "Mixed signals or illusions may appear in love. Reflect, observe, and let your intuition guide your choices. Your wisdom will help you navigate unclear energies and maintain healthy boundaries."
+  },
+  "finance": {
+    "upright": "Your skills and resources are perfectly aligned for success. Opportunities may show up through emails, invitations, or chance encounters. Focus and intentional action will help you manifest financial growth.",
+    "reversed": "Be cautious of overconfidence or missteps. Delays, conflicts, or missed cues may appear—observe carefully and act with integrity to stay on track."
+  },
+  "person": {
+    "upright": "This person is drawn to your energy and confidence. Notice small gestures, messages, or coincidences—they’re hints of genuine connection. Trust your instincts about their intentions.",
+    "reversed": "Ambiguity exists in their energy. Take your time observing subtle cues, and let patience guide your heart toward clarity and truth."
+  }
+}
+,
+ {
+  "name": "The High Priestess",
+  "upright": "The High Priestess upright invites you to step into stillness and trust the quiet wisdom within. She guides you to listen to intuition, dreams, and subtle messages from your environment. Today, hidden truths may emerge gently, asking you to observe, reflect, and act with discernment. The universe is whispering secrets meant for your growth.",
+  "reversed": "The High Priestess reversed warns that clarity may be blocked, secrets could be hidden, or confusion clouds your judgment. You may feel disconnected from your inner guidance—take a step back, allow space for reflection, and let the answers come in their own time.",
+  "image": "img/highpriestess.jpeg",
+  "arcana": "Major",
+  "back": "img/cardback3.jpeg",
+  "love": {
+    "upright": "In matters of the heart, subtle energies are at play. Look for gentle signs: dreams that linger, repeated numbers, quiet whispers from friends, or even fleeting glances. Someone may be showing interest in ways that aren’t obvious at first. Trust your intuition—it’s guiding you toward a meaningful connection. Your sensitivity and awareness allow you to see beneath the surface, revealing truths others might miss.",
+    "reversed": "Unseen currents may be clouding your romantic path. Secrets, unclear intentions, or hidden feelings could surface, creating confusion. Stay patient and resist rushing toward conclusions. Your inner knowing is your compass—observe quietly and let clarity reveal itself over time."
+  },
+  "finance": {
+    "upright": "Financially, subtle opportunities may present themselves through coincidences, hunches, or small patterns you notice in your day-to-day. Pay attention to what your instincts are telling you. Thoughtful reflection and trust in your inner wisdom will guide you toward successful and measured action.",
+    "reversed": "Obstacles or miscommunications may arise, causing confusion in financial matters. Avoid making hasty decisions or assuming you see the full picture. Take time to gather information and reflect—clarity will come if you honor patience and careful observation."
+  },
+  "person": {
+    "upright": "This person’s feelings or intentions may be hidden beneath the surface, but subtle signals will guide you: a text that catches your attention, a glance, or a dream that lingers. Pay attention to the quiet whispers of the universe—they are telling you what the heart cannot say aloud. Your intuition will lead you toward understanding the truth.",
+    "reversed": "Their energy may feel ambiguous or hard to read. Misunderstandings or hidden motives might cloud your perception. Step back, watch carefully, and trust your inner guidance. Patience and observation will reveal what’s real over time."
+  }
+},
+  {
+  "name": "The Empress",
+  "upright": "The Empress upright radiates abundance, creativity, and nurturing energy. She invites you to slow down and fully appreciate the beauty around you. Today is a day to connect with nature, creativity, and the nurturing forces in your life. Her presence encourages you to embrace abundance and let your caring energy flow outward, touching every area of your life.",
+  "reversed": "The Empress reversed signals blocks in creativity, self-care, or balance. You may feel disconnected from your nurturing side or overwhelmed by responsibilities. Pause, reflect, and restore harmony by tending to your own needs before giving to others.",
+  "image": "img/empress.jpeg",
+  "arcana": "Major",
+  "back": "img/cardback1.jpeg",
+  "love": {
+    "upright": "Love blossoms when care and attention are given freely. Today, small gestures—flowers, gentle words, shared laughter—may deepen connections. Your warmth and nurturing presence attract meaningful bonds. You are ready to give and receive love abundantly, and the energy you share is mirrored back to you.",
+    "reversed": "Blocks or neglect may interfere with connection. Perhaps you or your partner are not fully attentive, or self-care has been neglected. Take time to restore balance and harmony—your love grows strongest when your heart is centered and cared for."
+  },
+  "finance": {
+    "upright": "Opportunities for growth and prosperity bloom like seeds in fertile soil. Look for signs in collaborations, new projects, or small resources appearing in unexpected ways. Your creativity and careful attention can turn these seeds into lasting success. Embrace your intuition in financial decisions today.",
+    "reversed": "Neglected details or blocked creativity may slow progress. Take a step back and reorganize your approach. Reflect, plan, and nurture the opportunities before acting to ensure they grow into fruitful outcomes."
+  },
+  "person": {
+    "upright": "Someone may be drawn to your warmth, generosity, and abundance. Small gestures, subtle admiration, or quiet acts of kindness signal their interest. Pay attention to these gentle signs—they reveal genuine connection and appreciation for your presence.",
+    "reversed": "Distance or miscommunication may appear. Their energy might feel unclear or inconsistent. Patience and careful observation are key. Nurture understanding and clarity to uncover true intentions and foster meaningful connection."
+  }
+},
+  {
+  "name": "The Emperor",
+  "upright": "The Emperor upright embodies structure, authority, and stability. Today, you are called to take charge of your life with confidence and discipline. His energy encourages you to create solid foundations, set clear boundaries, and act with purpose. Leadership and responsibility are your allies now, guiding you toward long-term success.",
+  "reversed": "The Emperor reversed warns against rigidity, control, or power struggles. You may feel restricted, challenged, or unsure how to assert yourself. Take time to reassess, release unnecessary control, and approach situations with patience and flexibility.",
+  "image": "img/emperor.jpeg",
+  "arcana": "Major",
+  "back": "img/cardback2.jpeg",
+  "love": {
+    "upright": "In love, clarity and structure are key. Clear communication, dependable actions, and respect for boundaries will strengthen relationships. Someone may demonstrate care through consistent, reliable gestures—notice and appreciate these signs of stability and trust.",
+    "reversed": "Power dynamics or rigidity may challenge a relationship today. Conflicts could arise from control issues or stubbornness. Step back, observe objectively, and approach interactions with patience to restore harmony."
+  },
+  "finance": {
+    "upright": "Financial matters require careful planning and organization. Today, focus on building long-term stability, setting budgets, or taking disciplined steps toward your goals. Responsibility and structured action lead to security and growth.",
+    "reversed": "Disorder, impulsive spending, or lack of planning may create tension. Reassess strategies, pay attention to overlooked details, and bring structure back into your financial approach to regain balance."
+  },
+  "person": {
+    "upright": "This person may exude authority, confidence, or reliability. Observe their actions and words—they reveal stability and intention. Respectful, dependable gestures indicate a trustworthy and grounded connection.",
+    "reversed": "Their energy may feel controlling, rigid, or unpredictable. Patience and discernment are needed. Watch carefully and trust your intuition to understand their true intentions."
+  }
+},
+ {
+  "name": "The Hierophant",
+  "upright": "The Hierophant upright calls you to honor tradition, wisdom, and guidance from trusted sources. Today is a day to seek counsel, follow established structures, or connect with communities that share your values. By aligning with tried-and-true paths, you can find clarity, support, and meaningful growth.",
+  "reversed": "The Hierophant reversed suggests questioning authority, breaking from convention, or feeling disconnected from traditional structures. You may be challenged to think independently and find your own path. Trust your inner wisdom when navigating these moments.",
+  "image": "img/heirophant.jpeg",
+  "arcana": "Major",
+  "back": "img/cardback4.jpeg",
+  "love": {
+    "upright": "In love, guidance, shared values, and mutual respect are highlighted. This is a time to seek alignment in beliefs and intentions with your partner or potential connections. Traditions, rituals, or thoughtful conversations may strengthen bonds and deepen trust.",
+    "reversed": "Rigid expectations or resistance to tradition may create tension in relationships. Question what truly matters and avoid forcing conformity. Focus on understanding, flexibility, and open-hearted dialogue to navigate challenges."
+  },
+  "finance": {
+    "upright": "Financial opportunities may benefit from structured planning, advice, or learning from experienced mentors. Following proven methods and taking disciplined steps will support stability and growth.",
+    "reversed": "Rigid approaches or ignoring practical guidance may lead to setbacks. Reassess strategies, remain flexible, and trust your own discernment to regain balance and clarity."
+  },
+  "person": {
+    "upright": "This person may embody wisdom, reliability, or mentorship. Their guidance or support can be invaluable. Observe their actions and words—they reveal experience, trustworthiness, and intention.",
+    "reversed": "Their energy may feel overly controlling or dogmatic. Exercise discernment and maintain your independence. Focus on understanding their true motives and honor your own boundaries."
+  }
+},
+ 
+  {
+    "name": "The Lovers",
+    "upright": "The Lovers upright speaks of harmony, deep connection, and meaningful choices. Today, your heart may be drawn toward someone or a decision that requires aligning values and intentions. Pay attention to feelings that resonate deeply—they are guiding you toward authentic bonds.",
+    "reversed": "The Lovers reversed warns of misalignment, imbalance, or difficult choices. Confusion or temptation may cloud your heart. Take time to reflect on your true values and desires before committing or acting.",
+    "image": "img/lovers.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback3.jpeg",
+    "love": {
+      "upright": "Love flourishes through honesty and alignment. Watch for gestures, words, or moments that feel true to your heart. This is a day to choose connections that honor your values and support mutual growth.",
+      "reversed": "Misunderstandings or misaligned intentions may surface. Pause, reflect, and avoid rushing decisions. Focus on clarity and authenticity to guide your heart."
+    },
+    "finance": {
+      "upright": "Partnerships, collaborations, or joint ventures may bring financial growth. Look for opportunities that align with your goals and values, and act with mutual understanding.",
+      "reversed": "Conflicts in agreements or unclear terms may arise. Assess carefully before committing and avoid rushed financial decisions."
+    },
+    "person": {
+      "upright": "This person may represent choice, attraction, or deep connection. Observe their actions and subtle cues—they reveal true intentions and alignment.",
+      "reversed": "Their energy might feel conflicted or unclear. Patience and observation are needed to understand the depth of connection."
+    }
+  },
+  {
+    "name": "The Chariot",
+    "upright": "The Chariot upright signifies determination, focus, and forward movement. Today, your drive and discipline will help you overcome obstacles and achieve goals. Harness your confidence and willpower to steer your life in the direction you desire.",
+    "reversed": "The Chariot reversed warns of scattered energy, lack of control, or hesitation. Challenges may feel overwhelming if you push too hard without strategy. Slow down, regroup, and plan your next steps carefully.",
+    "image": "img/chariot.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback2.jpeg",
+    "love": {
+      "upright": "In love, momentum and clarity can bring progress. Take decisive, thoughtful action in matters of the heart. Confidence and communication help navigate challenges and move relationships forward.",
+      "reversed": "Impulsiveness or confusion may cause tension in relationships. Step back, reflect, and avoid forcing outcomes. Patience and clear communication are key."
+    },
+    "finance": {
+      "upright": "Focus, determination, and discipline will help achieve financial goals. Opportunities appear for those who take structured action and stay the course.",
+      "reversed": "Scattered energy or impulsive decisions may hinder progress. Reassess priorities, plan carefully, and avoid rushing into commitments."
+    },
+    "person": {
+      "upright": "This person may be ambitious, confident, and determined. Their actions are purposeful—observe carefully to understand their true intentions.",
+      "reversed": "Their energy may feel chaotic or inconsistent. Patience and observation will help you gauge their reliability and intentions accurately."
+    }
+  },
+  
+  {
+    "name": "Strength",
+    "upright": "Strength upright embodies courage, patience, and gentle power. Today, you are called to approach challenges with calm confidence and compassion. True power comes from inner resilience, self-control, and kindness, rather than force or aggression.",
+    "reversed": "Strength reversed warns of self-doubt, impulsivity, or feeling overwhelmed. You may struggle with patience or control. Take a step back, center yourself, and reconnect with your inner courage before acting.",
+    "image": "img/strength.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback2.jpeg",
+    "love": {
+      "upright": "In love, compassion, patience, and understanding are key. Approach relationships gently and with empathy. Small acts of care, encouragement, or support can strengthen bonds and deepen emotional connection.",
+      "reversed": "Impatience, frustration, or insecurity may create tension. Step back and reflect before reacting. Strength lies in gentle guidance, not force, and in trusting the flow of the heart."
+    },
+    "finance": {
+      "upright": "Financial challenges may arise, but careful, measured action will bring success. Patience and persistence are your allies, and thoughtful planning ensures stability and growth.",
+      "reversed": "Impulsive choices or frustration may hinder financial progress. Slow down, reassess your approach, and rely on steady, disciplined effort."
+    },
+    "person": {
+      "upright": "This person may exhibit calm confidence, patience, and empathy. Observe their actions and gestures—they reveal true intentions and gentle strength.",
+      "reversed": "Their energy may feel erratic, impatient, or overwhelming. Trust your intuition and wait for clarity before engaging deeply."
+    }
+  },
+  {
+    "name": "The Hermit",
+    "upright": "The Hermit upright invites introspection, solitude, and inner guidance. Today is a day to seek quiet reflection and connect with your inner wisdom. By stepping back from external distractions, you gain clarity, insight, and understanding.",
+    "reversed": "The Hermit reversed warns against isolation, avoidance, or refusing guidance. You may feel lost or disconnected. Seek balance between reflection and engagement, and allow support when needed.",
+    "image": "img/thehermit.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback9.jpeg",
+    "love": {
+      "upright": "In love, quiet reflection can reveal hidden truths and deepen understanding. Take time to observe subtle cues and listen to your intuition. Solitude may help clarify what your heart truly desires.",
+      "reversed": "Avoiding connection or withdrawing too much may create distance. Be mindful of isolation and seek balance between introspection and engagement in relationships."
+    },
+    "finance": {
+      "upright": "Financially, introspection and careful planning bring clarity. Reflect on long-term goals and avoid hasty decisions. Wisdom comes from observation and thoughtful strategy.",
+      "reversed": "Withdrawing completely or ignoring guidance may create confusion. Seek advice if needed and ensure you are making informed, grounded choices."
+    },
+    "person": {
+      "upright": "This person may be introspective, thoughtful, or cautious. Their subtle gestures, words, or presence reveal depth. Patience and observation will help you understand their intentions.",
+      "reversed": "Their energy may feel distant, withdrawn, or unclear. Be mindful and wait for signals to emerge before making assumptions or acting."
+    }
+  },
+{
+    "name": "Wheel of Fortune",
+    "upright": "The Wheel of Fortune upright signals change, cycles, and destiny in motion. Today may bring unexpected events or shifts that alter your path. Embrace the flow, stay adaptable, and trust that even surprising turns are part of a larger plan guiding you toward growth and opportunity.",
+    "reversed": "The Wheel of Fortune reversed warns of resistance to change, setbacks, or feeling stuck. Challenges may feel sudden or frustrating, but this is a call to adapt, reflect, and release control over what cannot be forced.",
+    "image": "img/wheeloffortune.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback1.jpeg",
+    "love": {
+      "upright": "In love, cycles and shifts may bring new connections or changes in existing relationships. Be open to surprises, unexpected opportunities, or insights that reveal what your heart truly needs.",
+      "reversed": "Changes may feel difficult or unsettling in relationships. Avoid clinging to patterns that no longer serve you. Flexibility and reflection will help you navigate emotional shifts."
+    },
+    "finance": {
+      "upright": "Financial opportunities or unexpected developments may arise. Embrace change and act with awareness to benefit from the cycles in motion.",
+      "reversed": "Unexpected challenges may appear in finances. Avoid resisting change or acting impulsively. Take time to assess, adapt, and plan carefully."
+    },
+    "person": {
+      "upright": "This person’s energy may be unpredictable or shifting. Pay attention to subtle signs and synchronicities—they reveal their intentions and the larger flow at play.",
+      "reversed": "Their behavior may feel inconsistent or frustrating. Patience and observation will help you understand their role in your current cycle."
+    }
+  },
+  {
+    "name": "Justice",
+    "upright": "Justice upright calls for fairness, balance, and clarity. Today emphasizes integrity, accountability, and making decisions with honesty. Trust in cause and effect—the choices you make now will shape outcomes with precision and fairness.",
+    "reversed": "Justice reversed warns of imbalance, dishonesty, or avoidance of responsibility. You may face situations where clarity is obscured or fairness feels threatened. Reflect carefully and act with integrity.",
+    "image": "img/justice.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback11.jpeg",
+    "love": {
+      "upright": "In love, honesty and clear communication are essential. Seek fairness, mutual respect, and transparency in your interactions. Align your actions with your values to strengthen bonds.",
+      "reversed": "Miscommunication, dishonesty, or unfairness may create tension. Pause, reflect, and ensure that your heart and words are aligned to restore balance."
+    },
+    "finance": {
+      "upright": "Financial decisions benefit from careful evaluation, fairness, and integrity. Weigh options thoughtfully and act with clear judgment to ensure stability and ethical outcomes.",
+      "reversed": "Watch for imbalances, hidden costs, or rushed decisions. Take time to review all details and ensure your approach is fair and well-grounded."
+    },
+    "person": {
+      "upright": "This person values fairness, honesty, and transparency. Their actions and words reflect intention and integrity. Pay attention to signs that reveal their true nature.",
+      "reversed": "Their energy may be inconsistent or misleading. Careful observation and discernment are required to understand their true motives."
+    }
+  },
+
+  
+  {
+    "name": "The Hanged Man",
+    "upright": "Pause, surrender, and new perspective bring enlightenment...",
+    "reversed": "Resistance, stagnation, or impatience may block growth...",
+    "image": "img/hangedman.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback1.jpeg",
+    "love": {
+      "upright": "Your relationships benefit from patience and seeing things from a new angle. Signs: floating feathers, hanging leaves, or gentle pauses. Embrace reflection—your heart gains clarity and depth.",
+      "reversed": "Impatience may cloud romance. Notice subtle signals and allow things to unfold. Your awareness transforms waiting into wisdom."
+    },
+    "finance": {
+      "upright": "Temporary pause or strategy reassessment leads to smarter decisions. Look for signs: suspended objects or reflective patterns. Patience now ensures long-term gain.",
+      "reversed": "Stagnation or forcing outcomes may cause setbacks. Step back, review plans, and trust timing to align with success."
+    },
+    "person": {
+      "upright": "Their energy may feel slow or contemplative. Signs: messages delayed or unusual synchronicities. Use patience to understand their perspective.",
+      "reversed": "Avoid frustration. Let time reveal their intentions. Observing quietly strengthens insight and clarity."
+    }
+  },
+  {
+    "name": "Death",
+    "upright": "Transformation, endings, and renewal mark a passage...",
+    "reversed": "Resistance, fear, or clinging to the past may hinder progress...",
+    "image": "img/death.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback1.jpeg",
+    "love": {
+      "upright": "Endings make room for deeper love. Signs: falling leaves, crows, or changing light. Release what no longer serves, and welcome renewal in the heart.",
+      "reversed": "Holding on may block new love. Observe cycles and let old patterns go. Your courage invites fresh, meaningful connections."
+    },
+    "finance": {
+      "upright": "Transformation brings financial rebirth. Signs: shifting opportunities, cleared obstacles, or synchronistic events. Embrace change for prosperity.",
+      "reversed": "Fear of change may stall growth. Release attachment, reevaluate resources, and trust cycles of abundance."
+    },
+    "person": {
+      "upright": "Interactions may evolve significantly. Signs: subtle changes, unusual coincidences. Trust that endings can open space for authentic connection.",
+      "reversed": "Resistance to change may obscure truth. Observe patterns and allow release to clarify their intentions."
+    }
+  },
+  {
+    "name": "Temperance",
+    "upright": "Balance, harmony, and integration guide your path...",
+    "reversed": "Imbalance, excess, or conflict may disrupt harmony...",
+    "image": "img/temperance.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback1.jpeg",
+    "love": {
+      "upright": "Patience and compromise strengthen your love life. Signs: flowing waters, birds in pairs, blending colors. Balance brings harmony and deep connection.",
+      "reversed": "Impatience or extremes may challenge relationships. Observe carefully and integrate lessons for smoother interaction."
+    },
+    "finance": {
+      "upright": "Moderation and wise blending of resources yield stability. Signs: harmonious patterns, gentle flow, or balanced energy. Your careful integration ensures steady growth.",
+      "reversed": "Excess or recklessness may create setbacks. Step back, reassess balance, and restore equilibrium."
+    },
+    "person": {
+      "upright": "This person resonates with your calm, balanced energy. Signs: gestures of care, smooth synchronicities. Harmonious interaction deepens connection.",
+      "reversed": "Watch for extremes or misalignment. Patience and observation guide clarity in understanding their intentions."
+    }
+  },
+  {
+    "name": "The Devil",
+    "upright": "Attachments, temptations, and shadows arise; awareness is key...",
+    "reversed": "Breaking free, awareness, and liberation are at hand...",
+    "image": "img/devil.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback1.jpeg",
+    "love": {
+      "upright": "Awareness brings freedom in relationships. Signs: observing repeated patterns or shadow behaviors. Release toxic dynamics and reclaim authentic love.",
+      "reversed": "Breaking free enhances emotional clarity. Watch for liberation signs—light breaking darkness, falling chains. Your heart gains power."
+    },
+    "finance": {
+      "upright": "Hidden influences may affect resources. Signs: chains, restrictive patterns. Awareness and conscious choice allow release and control.",
+      "reversed": "Opportunities to free yourself from financial traps appear. Observe, release, and regain independence."
+    },
+    "person": {
+      "upright": "They may feel bound or influenced by shadows. Watch for repetitive behaviors or signals. Your awareness helps guide mutual liberation.",
+      "reversed": "Energy shifts toward freedom and clarity. Observe the signs—release toxic patterns, and connect authentically."
+    }
+  },
+  {
+    "name": "The Tower",
+    "upright": "Sudden change, upheaval, and revelation shake foundations...",
+    "reversed": "Avoidance, fear of change, or delayed disaster may prolong struggle...",
+    "image": "img/tower.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback1.jpeg",
+    "love": {
+      "upright": "Unexpected shifts reveal truth in relationships. Signs: lightning, storms, or falling structures. Embrace necessary change; growth follows upheaval.",
+      "reversed": "Avoidance may prolong conflict. Observe warning signs and allow transformation to occur. Your heart emerges stronger."
+    },
+    "finance": {
+      "upright": "Sudden disruption may open new paths. Signs: unexpected events, collapse of old structures. Adapt quickly for new opportunities.",
+      "reversed": "Delays in change may cause stagnation. Observe carefully, prepare, and respond with resilience."
+    },
+    "person": {
+      "upright": "Their behavior or circumstances may shift suddenly. Signs: chaos, unexpected messages. Awareness helps you navigate the changes safely.",
+      "reversed": "Avoiding upheaval may create misunderstandings. Step back, reflect, and stay alert to subtle signals."
+    }
+  },
+  {
+    "name": "The Star",
+    "upright": "Hope, inspiration, and guidance light the way...",
+    "reversed": "Disillusionment, lost faith, or blocked inspiration may cloud vision...",
+    "image": "img/star.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback1.jpeg",
+    "love": {
+      "upright": "Hope and inspiration uplift your heart. Signs: stars, flowing water, birds in flight. Your dreams and intuition guide toward joy and healing.",
+      "reversed": "Temporary disillusion may appear. Seek clarity in signs, reconnect with hope, and trust your inner guidance."
+    },
+    "finance": {
+      "upright": "Inspiration guides your resources. Look for signs: flowing energy, repeated numbers, synchronistic events. Faith in your vision attracts abundance.",
+      "reversed": "Blocked insight may delay opportunities. Observe carefully, reflect, and adjust plans to align with clarity."
+    },
+    "person": {
+      "upright": "Their energy reflects hope and potential. Signs: small synchronicities, gestures, or dreams. Trust your intuition to nurture connection.",
+      "reversed": "Temporary setbacks may obscure their intent. Observation and patience reveal truth."
+    }
+  },
+  {
+    "name": "The Moon",
+    "upright": "Illusion, intuition, and hidden truths surface...",
+    "reversed": "Confusion, deception, or blocked intuition may mislead...",
+    "image": "img/themoon.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback1.jpeg",
+    "love": {
+      "upright": "Trust intuition; hidden feelings may emerge. Signs: moonlight, water reflections, nocturnal animals. Dreams and subtle cues guide your heart.",
+      "reversed": "Illusion may mislead. Observe patterns, clarify perception, and proceed with care."
+    },
+    "finance": {
+      "upright": "Hidden opportunities or risks exist. Signs: reflections, unusual patterns, numbers 222. Awareness brings clarity.",
+      "reversed": "Deception or confusion may interfere. Observe closely, seek guidance, and act cautiously."
+    },
+    "person": {
+      "upright": "Their energy may be mysterious. Signs: subtle gestures, hidden messages, dreams. Trust intuition to understand them fully.",
+      "reversed": "Be cautious of misperceptions. Take time to clarify signals before acting."
+    }
+  },
+  {
+    "name": "The Sun",
+    "upright": "Joy, clarity, and vitality shine upon you...",
+    "reversed": "Temporary setbacks, clouded joy, or lack of clarity may appear...",
+    "image": "img/sun.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback1.jpeg",
+    "love": {
+      "upright": "Joyful energy attracts love. Signs: sunflowers, bright light, playful moments. Happiness and clarity open the heart to connection.",
+      "reversed": "Temporary clouds may dim joy. Observe subtle positive signs, and allow clarity to return naturally."
+    },
+    "finance": {
+      "upright": "Success and clarity shine on your ventures. Signs: sunlight, vibrant growth, clear opportunities. Your energy brings prosperity.",
+      "reversed": "Short-term setbacks may occur. Patience and attention to detail restore clarity."
+    },
+    "person": {
+      "upright": "Their energy radiates positivity toward you. Signs: gestures, synchronicities, smiles. Let warmth and openness guide interaction.",
+      "reversed": "Momentary confusion may appear. Observe, clarify, and trust optimism to reconnect."
+    }
+  },
+  {
+    "name": "Judgement",
+    "upright": "Awakening, reflection, and renewal guide your path...",
+    "reversed": "Self-doubt, avoidance, or delayed awakening may stall progress...",
+    "image": "img/judgement.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback1.jpeg",
+    "love": {
+      "upright": "Reflection brings awareness in love. Signs: awakening birds, echoes, open skies. Listen to inner guidance for heartfelt decisions.",
+      "reversed": "Self-doubt may delay clarity. Observe signals and trust your awakening to guide choice."
+    },
+    "finance": {
+      "upright": "Opportunities for renewal appear. Signs: synchronicities, calls to action, revealing patterns. Awareness leads to fruitful decisions.",
+      "reversed": "Hesitation may block opportunity. Reflect, act consciously, and embrace clarity."
+    },
+    "person": {
+      "upright": "Their energy aligns with your awakening. Observe messages, gestures, or synchronicities. Connection deepens with mindful awareness.",
+      "reversed": "Uncertainty may cloud signals. Patience and reflection clarify their intentions."
+    }
+  },
+  {
+    "name": "The World",
+    "upright": "Completion, integration, and fulfillment mark the journey’s end...",
+    "reversed": "Incomplete cycles, delays, or lack of closure may appear...",
+    "image": "img/theworld.jpeg",
+    "arcana": "Major",
+    "back": "img/cardback1.jpeg",
+    "love": {
+      "upright": "Fulfillment and harmony arrive in love. Signs: birds in flight, blooming flowers, celestial alignment. Celebrate connection and shared growth.",
+      "reversed": "Unfinished cycles may cause frustration. Review relationships, complete necessary steps, and embrace closure."
+    },
+    "finance": {
+      "upright": "Success and completion manifest. Signs: achievements, full cycles, finished projects. Your diligence and awareness bring results.",
+      "reversed": "Delays or unfinished plans may appear. Assess cycles carefully and take steps to finalize projects."
+    },
+    "person": {
+      "upright": "Connection feels complete and harmonious. Signs: shared experiences, synchronicities, mutual understanding. Celebrate the wholeness of interaction.",
+      "reversed": "Closure or clarity is pending. Observe, finalize pending matters, and allow the relationship to settle naturally."
+    }
+  },
+
+
+  {
+    "name": "Ace of Wands",
+    "image": "img/aceofwands.jpeg",
+    "upright": "A surge of inspiration, new beginnings, and creative energy. The Ace of Wands signals the spark of a new project or passion.",
+    "reversed": "Blocked creativity, delays, or lack of direction. The reversed Ace of Wands asks you to reconnect with your inner fire.",
+    "love": {
+      "upright": "A new romantic spark or exciting connection emerges. Signs: bright lights, butterflies, repeated numbers 1 or 111. Your heart is open and ready—trust its instincts.",
+      "reversed": "Romantic energy may feel stalled. Observe subtle cues, reflect inward, and allow your inner fire to reignite connection."
+    },
+    "finance": {
+      "upright": "Fresh opportunities and bold initiatives bring growth. Signs: sudden inspiration, new ideas, or synchronicities. Your action now ignites abundance.",
+      "reversed": "Financial plans may face delays. Pause, review, and reconnect with your vision before acting."
+    },
+    "person": {
+      "upright": "Someone may bring energetic, inspiring energy into your life. Watch for signs: messages, gestures, or synchronicities. Your awareness strengthens connection.",
+      "reversed": "Energy may feel scattered. Observe carefully and let insight guide interactions."
+    }
+  },
+  {
+    "name": "Two of Wands",
+    "image": "img/twoofwands.jpeg",
+    "upright": "Planning, progress, and decisions. The Two of Wands invites you to look ahead and make choices for your future.",
+    "reversed": "Fear of change, indecision, or playing it safe. The reversed Two of Wands warns against stagnation.",
+    "love": {
+      "upright": "A choice in romance emerges; consider the future. Signs: crossroads, paired animals, repeated numbers 2. Trust your vision and intuition.",
+      "reversed": "Indecision may cloud romantic direction. Pause and reflect before committing."
+    },
+    "finance": {
+      "upright": "Planning and strategy will guide success. Signs: maps, markers, repeating numbers. Thoughtful preparation brings reward.",
+      "reversed": "Hesitation may block progress. Reassess goals and act with clarity."
+    },
+    "person": {
+      "upright": "Someone may appear to offer guidance or options. Observe gestures and synchronicities to understand their intent.",
+      "reversed": "Mixed signals may appear. Wait and watch before responding."
+    }
+  },
+  {
+    "name": "Three of Wands",
+    "image": "img/threeofwands.jpeg",
+    "upright": "Expansion, foresight, and growth. The Three of Wands encourages you to broaden your horizons.",
+    "reversed": "Delays, obstacles, or lack of vision. The reversed Three of Wands asks you to reassess your plans.",
+    "love": {
+      "upright": "Opportunities for growth in love are appearing. Signs: distant lights, birds in flight, repeating numbers 3. Trust exploration and expansion.",
+      "reversed": "Romantic plans may face delays. Observe patterns, adjust approach, and remain patient."
+    },
+    "finance": {
+      "upright": "Expansion and forward planning bring reward. Signs: maps, ships, or progress markers. Strategic steps yield growth.",
+      "reversed": "Obstacles may slow financial growth. Reevaluate and act with foresight."
+    },
+    "person": {
+      "upright": "They may be looking ahead, considering the future. Observe gestures and synchronicities for clarity.",
+      "reversed": "Plans may feel unclear. Patience reveals their intentions."
+    }
+  },
+  {
+    "name": "Four of Wands",
+    "image": "img/fourofwands.jpeg",
+    "upright": "Celebration, harmony, and homecoming. The Four of Wands marks joyful events and stability.",
+    "reversed": "Tension, incomplete projects, or disrupted celebrations. The reversed Four of Wands suggests a need for resolution.",
+    "love": {
+      "upright": "Joyful milestones appear in romance. Signs: flowers, dancing, paired birds. Celebrate shared happiness and harmony.",
+      "reversed": "Disruptions may appear. Communicate openly and restore balance."
+    },
+    "finance": {
+      "upright": "Stability and achievement are evident. Signs: successful projects, celebrations, completed goals. Prosperity follows dedication.",
+      "reversed": "Incomplete projects may block reward. Resolve details carefully."
+    },
+    "person": {
+      "upright": "Someone brings joy and balance to your life. Notice gestures, synchronicities, or shared celebrations.",
+      "reversed": "Tension may obscure intentions. Observe, communicate, and restore connection."
+    }
+  },
+  {
+    "name": "Five of Wands",
+    "image": "img/fiveofwands.jpeg",
+    "upright": "Conflict, competition, and challenges. The Five of Wands represents healthy rivalry or struggle.",
+    "reversed": "Avoidance of conflict, inner tension, or suppressed anger. The reversed Five of Wands calls for honest communication.",
+    "love": {
+      "upright": "Romantic challenges may surface. Signs: small conflicts, competing energies, repeated numbers 5. Use communication to find harmony.",
+      "reversed": "Avoiding issues may deepen tension. Face challenges calmly and seek understanding."
+    },
+    "finance": {
+      "upright": "Competitive energies drive success. Signs: rivalries, dynamic projects. Constructive action leads to progress.",
+      "reversed": "Avoidance may block opportunity. Address tensions and act decisively."
+    },
+    "person": {
+      "upright": "They may challenge or inspire you to grow. Observe subtle signs to navigate interactions.",
+      "reversed": "Avoiding conflict may hide true intentions. Awareness protects your heart."
+    }
+  },
+  {
+    "name": "Six of Wands",
+    "image": "img/sixofwands.jpeg",
+    "upright": "Victory, recognition, and success. The Six of Wands celebrates achievements and public acknowledgment.",
+    "reversed": "Ego, lack of recognition, or delayed success. The reversed Six of Wands asks you to stay humble.",
+    "love": {
+      "upright": "Recognition and harmony in love are present. Signs: applause, smiles, repeated numbers 6. Celebrate mutual admiration.",
+      "reversed": "Delayed recognition may cause tension. Remain humble and patient for romantic clarity."
+    },
+    "finance": {
+      "upright": "Success and acknowledgment arrive. Signs: awards, achievements, visible progress. Continue diligence for rewards.",
+      "reversed": "Obstacles may postpone recognition. Patience and humility guide long-term success."
+    },
+    "person": {
+      "upright": "Someone admires your efforts or energy. Watch gestures and synchronicities. Celebrate mutual respect.",
+      "reversed": "Recognition may be delayed. Stay grounded and patient with interactions."
+    }
+  },
+  {
+    "name": "Seven of Wands",
+    "image": "img/sevenofwands.jpeg",
+    "upright": "Perseverance, defense, and standing your ground. The Seven of Wands urges you to hold firm.",
+    "reversed": "Giving up, overwhelm, or lack of confidence. The reversed Seven of Wands suggests reevaluating your position.",
+    "love": {
+      "upright": "Defend your heart and values. Signs: firm stances, subtle gestures, repeated numbers 7. Courage ensures clarity in love.",
+      "reversed": "Feeling overwhelmed may create tension. Step back, reflect, and regain inner strength."
+    },
+    "finance": {
+      "upright": "Stand firm in financial decisions. Signs: solid foundations, persistent effort. Resilience brings reward.",
+      "reversed": "Doubt or fatigue may impede progress. Reassess plans and focus on core goals."
+    },
+    "person": {
+      "upright": "Someone respects your stance or effort. Notice signals and maintain boundaries.",
+      "reversed": "Signals may feel challenging. Patience and evaluation guide connection safely."
+    }
+  },
+  {
+    "name": "Eight of Wands",
+    "image": "img/eightofwands.jpeg",
+    "upright": "Speed, progress, and swift action. The Eight of Wands signals rapid movement and communication.",
+    "reversed": "Delays, miscommunication, or frustration. The reversed Eight of Wands asks for patience.",
+    "love": {
+      "upright": "Romantic messages or progress may come quickly. Signs: fast birds, messages, repeated numbers 8. Trust the flow.",
+      "reversed": "Delays or miscommunication appear. Observe, clarify, and exercise patience."
+    },
+    "finance": {
+      "upright": "Rapid progress and opportunities. Signs: swift movement, sudden news. Take action wisely.",
+      "reversed": "Slowdowns may occur. Avoid rushing; wait for clear signals."
+    },
+    "person": {
+      "upright": "Someone’s intentions or energy moves fast. Watch for signs and respond thoughtfully.",
+      "reversed": "Patience is required. Observe carefully before action."
+    }
+  },
+  {
+    "name": "Nine of Wands",
+    "image": "img/nineofwands.jpeg",
+    "upright": "Resilience, persistence, and boundaries. The Nine of Wands encourages you to keep going.",
+    "reversed": "Exhaustion, paranoia, or defensiveness. The reversed Nine of Wands warns against burnout.",
+    "love": {
+      "upright": "Protect your heart while staying open. Signs: boundaries, small victories, repeated numbers 9. Courage and patience guide connection.",
+      "reversed": "Fatigue may cloud judgment. Rest and reset before engaging."
+    },
+    "finance": {
+      "upright": "Persistence pays off. Signs: steady effort, consistent progress. Resilience ensures achievement.",
+      "reversed": "Overwork or stress may hinder results. Take a step back to recharge."
+    },
+    "person": {
+      "upright": "Someone admires your perseverance. Observe respect, gestures, or signals of support.",
+      "reversed": "Tension may cause miscommunication. Boundaries and patience restore clarity."
+    }
+  },
+  {
+    "name": "Ten of Wands",
+    "image": "img/tenofwands.jpeg",
+    "upright": "Burden, responsibility, and hard work. The Ten of Wands marks the final push before completion.",
+    "reversed": "Release, delegation, or collapse. The reversed Ten of Wands asks you to lighten your load.",
+    "love": {
+      "upright": "Commitments and effort are required. Signs: weight carried, structured gestures. Completion brings fulfillment.",
+      "reversed": "Avoid overload in relationships. Delegate and seek balance."
+    },
+    "finance": {
+      "upright": "Heavy workload brings reward. Signs: projects near completion, diligence acknowledged. Finish strong.",
+      "reversed": "Overextension may cause strain. Prioritize and delegate wisely."
+    },
+    "person": {
+      "upright": "Someone values your dedication. Observe acknowledgment, gestures, and support.",
+      "reversed": "Avoid taking on too much. Protect your energy while maintaining connections."
+    }
+  },
+  {
+    "name": "Page of Wands",
+    "image": "img/pageofwands.jpeg",
+    "upright": "Enthusiasm, exploration, and discovery. The Page of Wands brings fresh ideas and adventure.",
+    "reversed": "Lack of direction, immaturity, or setbacks. The reversed Page of Wands suggests caution.",
+    "love": {
+      "upright": "A new, playful romantic spark appears. Signs: curiosity, messages, repeated numbers 11. Embrace learning and excitement.",
+      "reversed": "Immaturity may cause missteps. Observe, reflect, and proceed cautiously."
+    },
+    "finance": {
+      "upright": "Fresh opportunities and ideas appear. Signs: creative bursts, new projects. Pursue wisely.",
+      "reversed": "Disorganization may block progress. Plan carefully before acting."
+    },
+    "person": {
+      "upright": "Someone brings curiosity and inspiration. Observe gestures, messages, and energy.",
+      "reversed": "Their energy may be inconsistent. Patience and careful observation guide connection."
+    }
+  },
+  {
+    "name": "Knight of Wands",
+    "image": "img/knightofwands.jpeg",
+    "upright": "Action, passion, and impulsiveness. The Knight of Wands charges ahead with confidence.",
+    "reversed": "Recklessness, haste, or frustration. The reversed Knight of Wands warns against acting without thinking.",
+    "love": {
+      "upright": "Passion and bold moves in romance. Signs: fast messages, sparks, repeated numbers 12. Confidence fuels connection.",
+      "reversed": "Impulsiveness may create tension. Pause and reflect before acting."
+    },
+    "finance": {
+      "upright": "Bold action drives results. Signs: sudden opportunities, swift movement. Take calculated risks.",
+      "reversed": "Haste may cause missteps. Review carefully before proceeding."
+    },
+    "person": {
+      "upright": "They bring dynamic energy. Observe actions and messages for alignment.",
+      "reversed": "Watch for impulsiveness. Patience ensures clarity."
+    }
+  },
+  {
+    "name": "Queen of Wands",
+    "image": "img/queenofwands.jpeg",
+    "upright": "Confidence, independence, and charisma. The Queen of Wands inspires others and leads boldly.",
+    "reversed": "Jealousy, insecurity, or selfishness. The reversed Queen of Wands asks for self-reflection.",
+    "love": {
+      "upright": "Radiates warmth and attracts love. Signs: gestures, smiles, repeated numbers 13. Confidence and presence inspire connection.",
+      "reversed": "Insecurity may create tension. Reflect inward to restore harmony."
+    },
+    "finance": {
+      "upright": "Leadership and charisma drive success. Signs: recognition, initiative, initiative taken. Bold vision brings reward.",
+      "reversed": "Overconfidence or ego may cause setbacks. Ground yourself."
+    },
+    "person": {
+      "upright": "They inspire and lead. Observe gestures, advice, or energy for guidance.",
+      "reversed": "Jealousy or ego may complicate connection. Awareness and reflection protect interaction."
+    }
+  },
+  {
+    "name": "King of Wands",
+    "image": "img/kingofwands.jpeg",
+    "upright": "Leadership, vision, and entrepreneurship. The King of Wands motivates and guides.",
+    "reversed": "Impulsiveness, arrogance, or ruthlessness. The reversed King of Wands cautions against ego.",
+    "love": {
+      "upright": "Confidence and vision attract loyal partners. Signs: gestures of respect, supportive actions, repeated numbers 14. Trust the connection.",
+      "reversed": "Arrogance may cause strain. Humility restores harmony."
+    },
+    "finance": {
+      "upright": "Bold leadership ensures financial success. Signs: decisive action, completed projects. Strategic moves pay off.",
+      "reversed": "Impulsiveness may lead to missteps. Reassess approach."
+    },
+    "person": {
+      "upright": "A natural leader, inspiring and protective. Observe gestures and guidance.",
+      "reversed": "Ego or impatience may interfere. Awareness ensures clear interaction."
+    }
+  },
+  
+  
+  {
+    "name": "Ace of Cups",
+    "arcana": "Minor",
+    "image": "img/aceofcups.jpeg",
+    "upright": "A fresh start in love, emotions, or creativity. Open your heart and embrace new connections.",
+    "reversed": "Blocked emotions, missed opportunities, or hesitation in love or creativity.",
+    "love": {
+      "upright": "New romantic energy or emotional awakening. Signs: butterflies, flowing water, repeated numbers 111. Embrace openness.",
+      "reversed": "Emotional blocks may appear. Reflect inward and notice subtle messages guiding your heart."
+    },
+    "finance": {
+      "upright": "Creative or emotional ventures may bring reward. Observe opportunities and flow.",
+      "reversed": "Hesitation may stall progress. Reflect and plan carefully."
+    },
+    "person": {
+      "upright": "Someone brings gentle, inspiring energy. Notice gestures and synchronicities.",
+      "reversed": "They may feel distant or reserved. Patience and observation guide understanding."
+    }
+  },
+  {
+    "name": "Two of Cups",
+    "arcana": "Minor",
+    "image": "img/twoofcups.jpeg",
+    "upright": "Mutual attraction, partnership, or harmony.",
+    "reversed": "Disconnection, imbalance, or miscommunication in relationships.",
+    "love": {
+      "upright": "Deep connection, partnership, or mutual affection. Signs: birds in pairs, mirrored reflections. Trust balance.",
+      "reversed": "Tension or misalignment may appear. Observe dreams or repeated numbers to reconcile."
+    },
+    "finance": {
+      "upright": "Collaborations and joint ventures may flourish. Notice gestures of support.",
+      "reversed": "Imbalance or miscommunication may stall projects. Reassess shared plans."
+    },
+    "person": {
+      "upright": "Someone fosters harmony and partnership. Observe their supportive energy.",
+      "reversed": "Conflicts may surface. Awareness ensures understanding."
+    }
+  },
+  {
+    "name": "Three of Cups",
+    "arcana": "Minor",
+    "image": "img/threeofcups.jpeg",
+    "upright": "Celebration, friendship, and joy.",
+    "reversed": "Overindulgence, gossip, or conflicts among friends.",
+    "love": {
+      "upright": "Joyful gatherings or romantic fun appear. Signs: butterflies, music, festive energy.",
+      "reversed": "Disruptions or misunderstandings may occur. Observe dynamics and restore harmony."
+    },
+    "finance": {
+      "upright": "Collaborative projects or group success emerge. Shared effort brings reward.",
+      "reversed": "Overextension or distraction may block progress. Refocus energy."
+    },
+    "person": {
+      "upright": "Someone brings celebration and support. Notice their gestures and energy.",
+      "reversed": "Tension may arise in social circles. Awareness restores balance."
+    }
+  },
+  {
+    "name": "Four of Cups",
+    "arcana": "Minor",
+    "image": "img/fourofcups.jpeg",
+    "upright": "Contemplation, introspection, or emotional reevaluation.",
+    "reversed": "Missed opportunities or apathy.",
+    "love": {
+      "upright": "Pause and reflect on romantic feelings. Signs: subtle messages, dreams. Inner wisdom guides your heart.",
+      "reversed": "Opportunities may pass unnoticed. Open awareness to notice potential connections."
+    },
+    "finance": {
+      "upright": "Evaluate financial or creative opportunities carefully before acting.",
+      "reversed": "Inattention may lead to missed chances. Observe and plan intentionally."
+    },
+    "person": {
+      "upright": "Someone invites reflection or emotional clarity. Notice gestures and patterns.",
+      "reversed": "They may appear distant. Patience helps reveal their intentions."
+    }
+  },
+  {
+    "name": "Five of Cups",
+    "arcana": "Minor",
+    "image": "img/fiveofcups.jpeg",
+    "upright": "Grief, loss, or disappointment, but hope remains.",
+    "reversed": "Acceptance, moving on, or healing.",
+    "love": {
+      "upright": "Emotional disappointment may appear. Signs: birds or feathers. Focus on what remains positive.",
+      "reversed": "Healing and moving forward are possible. Dreams or gentle reminders guide recovery."
+    },
+    "finance": {
+      "upright": "Loss or setback may occur. Observe opportunities still present.",
+      "reversed": "Recovery and reconciliation bring financial restoration."
+    },
+    "person": {
+      "upright": "Someone may cause sadness or teach emotional lessons. Observe subtle cues.",
+      "reversed": "Healing and renewed connection are possible with awareness."
+    }
+  },
+  {
+    "name": "Six of Cups",
+    "arcana": "Minor",
+    "image": "img/sixofcups.jpeg",
+    "upright": "Nostalgia, childhood memories, or reconnection.",
+    "reversed": "Clinging to the past or unrealistic nostalgia.",
+    "love": {
+      "upright": "Rekindled romance or joyful memories. Signs: butterflies, playful animals, angel numbers 222.",
+      "reversed": "Past attachments may cloud current relationships. Reflect and stay present."
+    },
+    "finance": {
+      "upright": "Past experiences bring valuable lessons. Opportunities from old connections may arise.",
+      "reversed": "Avoid repeating past mistakes. Stay grounded."
+    },
+    "person": {
+      "upright": "Someone brings nostalgic or comforting energy. Observe interactions.",
+      "reversed": "Clinging may create tension. Awareness helps guide connection."
+    }
+  },
+  {
+    "name": "Seven of Cups",
+    "arcana": "Minor",
+    "image": "img/sevenofcups.jpeg",
+    "upright": "Choices, dreams, or imagination.",
+    "reversed": "Confusion, illusions, or indecision.",
+    "love": {
+      "upright": "Romantic possibilities abound. Signs: birds in flight, sparkling lights. Follow intuition and creativity.",
+      "reversed": "Clarity may be needed. Avoid illusions and reflect on true desires."
+    },
+    "finance": {
+      "upright": "Options and opportunities appear. Evaluate carefully before acting.",
+      "reversed": "Avoid scattered energy. Focus on practical outcomes."
+    },
+    "person": {
+      "upright": "Someone inspires imagination and options. Notice patterns in gestures or messages.",
+      "reversed": "Confusion may appear. Observation and reflection are key."
+    }
+  },
+  {
+    "name": "Eight of Cups",
+    "arcana": "Minor",
+    "image": "img/eightofcups.jpeg",
+    "upright": "Walking away from what no longer serves you.",
+    "reversed": "Fear of change or stagnation.",
+    "love": {
+      "upright": "Leaving unhealthy relationships or patterns. Signs: feathers, shadows, flowing water. Courage guides your heart.",
+      "reversed": "Fear may block emotional progress. Reflect and act consciously."
+    },
+    "finance": {
+      "upright": "Leaving unproductive ventures for growth. Trust your intuition.",
+      "reversed": "Hesitation may stall progress. Evaluate carefully before moving on."
+    },
+    "person": {
+      "upright": "Someone may be moving away emotionally or creating space. Observe signs.",
+      "reversed": "Fear or stagnation may obscure intentions. Patience brings clarity."
+    }
+  },
+  {
+    "name": "Nine of Cups",
+    "arcana": "Minor",
+    "image": "img/nineofcups.jpeg",
+    "upright": "Emotional fulfillment, wishes coming true, contentment.",
+    "reversed": "Overindulgence or unfulfilled desires.",
+    "love": {
+      "upright": "Romantic satisfaction and joy. Signs: butterflies, joyful animals, angel numbers 333.",
+      "reversed": "Overidealization may block happiness. Focus on gratitude and balance."
+    },
+    "finance": {
+      "upright": "Goals and wishes manifest. Enjoy your achievements.",
+      "reversed": "Avoid overindulgence or unrealistic expectations."
+    },
+    "person": {
+      "upright": "Someone brings emotional satisfaction. Notice their supportive energy.",
+      "reversed": "Expectations may be unrealistic. Awareness ensures harmony."
+    }
+  },
+  {
+    "name": "Ten of Cups",
+    "arcana": "Minor",
+    "image": "img/tenofcups.jpeg",
+    "upright": "Harmony, family joy, and lasting happiness.",
+    "reversed": "Disruption or tension in relationships.",
+    "love": {
+      "upright": "Fulfillment and joy in love and family. Signs: birds in pairs, rainbows, angel numbers 444.",
+      "reversed": "Tensions may arise. Observation and communication restore balance."
+    },
+    "finance": {
+      "upright": "Stable and fulfilling financial situation. Shared success and abundance appear.",
+      "reversed": "Disruptions may occur. Patience and reassessment help maintain harmony."
+    },
+    "person": {
+      "upright": "Someone contributes to emotional fulfillment. Notice gestures and energy.",
+      "reversed": "Conflict may appear. Awareness and dialogue restore connection."
+    }
+  },
+  {
+    "name": "Page of Cups",
+    "arcana": "Minor",
+    "image": "img/pageofcups.jpeg",
+    "upright": "New emotional experiences, intuition, or creative inspiration.",
+    "reversed": "Immaturity, emotional setbacks, or blocked intuition.",
+    "love": {
+      "upright": "Playful romantic spark or emotional curiosity. Signs: playful animals, gentle waves, angel numbers 101.",
+      "reversed": "Immaturity may affect interactions. Reflect and observe before acting."
+    },
+    "finance": {
+      "upright": "Fresh creative ideas bring opportunity. Observe subtle signals.",
+      "reversed": "Blocks may slow progress. Plan carefully."
+    },
+    "person": {
+      "upright": "Someone inspires emotional curiosity or growth. Notice gestures.",
+      "reversed": "Setbacks or immaturity may appear. Awareness ensures healthy engagement."
+    }
+  },
+  {
+    "name": "Knight of Cups",
+    "arcana": "Minor",
+    "image": "img/knightofcups.jpeg",
+    "upright": "Romantic gestures, pursuit of dreams, or emotional courage.",
+    "reversed": "Overly idealistic or moody behavior.",
+    "love": {
+      "upright": "Romantic pursuit or heartfelt gestures. Signs: birds, butterflies, flowing streams.",
+      "reversed": "Moodiness may create tension. Observe and adjust approach."
+    },
+    "finance": {
+      "upright": "Chasing creative or emotional ventures. Opportunities may require intuition.",
+      "reversed": "Idealism may cloud judgment. Reflect before acting."
+    },
+    "person": {
+      "upright": "Someone brings romantic or dreamy energy. Watch their signals.",
+      "reversed": "Expect fluctuations. Awareness guides engagement."
+    }
+  },
+  {
+    "name": "Queen of Cups",
+    "arcana": "Minor",
+    "image": "img/queenofcups.jpeg",
+    "upright": "Compassion, intuition, and emotional wisdom.",
+    "reversed": "Emotional overwhelm or co-dependency.",
+    "love": {
+      "upright": "Nurturing, empathetic energy in love. Signs: gentle animals, water, feathers.",
+      "reversed": "Over-involvement or co-dependency may appear. Reflect and set boundaries."
+    },
+    "finance": {
+      "upright": "Intuition guides financial or creative decisions. Observe subtle opportunities.",
+      "reversed": "Emotional decisions may cloud judgment. Seek clarity."
+    },
+    "person": {
+      "upright": "Someone embodies empathy and guidance. Notice their influence.",
+      "reversed": "Emotional overwhelm may impact connection. Boundaries protect both."
+    }
+  },
+  {
+    "name": "King of Cups",
+    "arcana": "Minor",
+    "image": "img/kingofcups.jpeg",
+    "upright": "Emotional mastery, diplomacy, and balanced guidance.",
+    "reversed": "Emotional manipulation, instability, or hidden feelings.",
+    "love": {
+      "upright": "Stable, compassionate romantic presence. Signs: birds in flight, calm waters.",
+      "reversed": "Hidden emotions or manipulation may appear. Observe carefully."
+    },
+    "finance": {
+      "upright": "Balanced approach leads to financial stability. Observe subtle opportunities.",
+      "reversed": "Instability or emotional influence may disrupt progress. Reflect and adjust."
+    },
+    "person": {
+      "upright": "Someone demonstrates emotional intelligence and guidance. Notice gestures.",
+      "reversed": "Hidden motives may appear. Awareness ensures clarity."
+    }
+  },
+  
+  
+  {
+    "name": "Ace of Swords",
+    "arcana": "Minor",
+    "upright": "Clarity, breakthroughs, and new ideas. Watch for lightning, birds in flight, or angel numbers 111. Affirmation: your mind is sharp and ready to cut through confusion.",
+    "reversed": "Confusion, mental blocks, or miscommunication. Pay attention to dreams or subtle signs guiding your thoughts.",
+    "image": "img/aceofsword.jpeg",
+    "love": {
+      "upright": "Your mind and heart are aligned for clear communication and new emotional beginnings. Signs like clear skies, birds in flight, or repeating numbers 111 signal breakthrough conversations. Affirmation: your clarity invites honesty and harmony in relationships.",
+      "reversed": "Miscommunication or misunderstandings may arise. Observe dreams or repeated patterns as guidance. Affirmation: your inner wisdom will untangle confusion and restore clarity in love."
+    },
+    "finance": {
+      "upright": "A breakthrough or new insight in financial matters is coming. Signs: sudden opportunities, lightning-like inspiration, or repeating numbers 111. Affirmation: your sharp thinking empowers profitable decisions.",
+      "reversed": "Blocks or unclear information may hinder progress. Pay attention to subtle signs and double-check details. Affirmation: patience and discernment will guide you to stability."
+    },
+    "person": {
+      "upright": "This person brings clarity or a fresh perspective into your life. Signs: clear messages, decisive actions, or synchronicities. Affirmation: trust your intuition to understand their intentions.",
+      "reversed": "Their intentions may be unclear or confusing. Observe their actions carefully. Affirmation: your awareness protects your heart and ensures balanced connection."
+    }
+  },
+  {
+    "name": "Two of Swords",
+    "arcana": "Minor",
+    "upright": "Decision-making, balance, and inner reflection. Signs: mirrored reflections, quiet birds, or numbers 202. Affirmation: trust your intuition to guide your choices.",
+    "reversed": "Indecision, avoidance, or emotional stalemate. Dreams or repeated signs nudge you toward clarity.",
+    "image": "img/twoofswords.jpeg",
+    "love": {
+      "upright": "A choice or decision in your romantic life is required. Signs like mirrored reflections, paired birds, or number 202 guide your heart. Affirmation: trusting your inner voice brings harmony and alignment.",
+      "reversed": "Avoidance may create tension or uncertainty. Observe subtle signs in dreams or nature. Affirmation: taking action with courage restores clarity and connection."
+    },
+    "finance": {
+      "upright": "Balanced choices will bring financial stability. Signs: scales, mirrored opportunities, or repeated numbers. Affirmation: your careful deliberation leads to prosperity.",
+      "reversed": "Indecision may slow progress or opportunities. Dreams or subtle cues encourage clarity. Affirmation: trust your analysis to make wise financial moves."
+    },
+    "person": {
+      "upright": "This person represents a balanced, thoughtful influence. Look for calm gestures, reflective actions, or repeated synchronicities. Affirmation: your intuition reveals their alignment with your energy.",
+      "reversed": "Mixed signals or hesitation may appear. Observe and reflect. Affirmation: clarity emerges when patience guides perception."
+    }
+  },
+  {
+    "name": "Three of Swords",
+    "arcana": "Minor",
+    "upright": "Heartbreak, sorrow, or painful truths. Signs: rain, crows, or angel numbers 333. Affirmation: your heart is resilient, and healing is on its way.",
+    "reversed": "Recovery, forgiveness, or emotional release. Observe dreams or subtle messages guiding emotional growth.",
+    "image": "img/threeofswords.jpeg",
+    "love": {
+      "upright": "Painful truths or heartbreak may surface, but clarity brings healing. Watch for rainy days, crows, or repeated 333 sequences. Affirmation: your heart will mend, and understanding will follow sorrow.",
+      "reversed": "Emotional recovery or forgiveness is underway. Signs: gentle rain, calming winds, or small synchronicities. Affirmation: your resilience restores love’s flow."
+    },
+    "finance": {
+      "upright": "Financial setbacks or missteps may occur. Observe patterns, missed opportunities, or repeated numbers 333. Affirmation: lessons from difficulty guide wiser choices.",
+      "reversed": "Recovery or reconciliation in finances is possible. Signs: small victories, balanced outcomes, or reassuring synchronicities. Affirmation: your strategy regains stability."
+    },
+    "person": {
+      "upright": "This person may bring clarity through difficult conversations. Signs: tears, honest words, or repeated numbers 333. Affirmation: honesty builds trust, even after pain.",
+      "reversed": "They may be healing or opening up slowly. Observe gentle actions or small gestures. Affirmation: patience nurtures emotional understanding."
+    }
+  },
+  {
+    "name": "Four of Swords",
+    "arcana": "Minor",
+    "upright": "Rest, contemplation, and mental rejuvenation. Watch for gentle breezes, butterflies, or angel numbers 444. Affirmation: taking pause restores your clarity and strength.",
+    "reversed": "Restlessness, burnout, or ignored recovery. Dreams or signs remind you to slow down.",
+    "image": "img/fourofswords.jpeg",
+    "love": {
+      "upright": "A pause or reflective period in love helps clarity. Signs: quiet mornings, butterflies, or number 444. Affirmation: your heart finds renewal through stillness.",
+      "reversed": "Ignoring the need to rest may create tension. Pay attention to dreams and subtle warnings. Affirmation: slowing down restores emotional harmony."
+    },
+    "finance": {
+      "upright": "Time to pause, reassess, and plan next steps in financial matters. Signs: calm waters, reflective moments, or repeated numbers 444. Affirmation: patience ensures strategic growth.",
+      "reversed": "Restlessness or burnout may cloud judgment. Observe for subtle signs guiding prudent action. Affirmation: balanced reflection restores clarity and productivity."
+    },
+    "person": {
+      "upright": "This person may need quiet or personal space. Signs: gentle gestures, patience, or small synchronicities. Affirmation: respect and reflection deepen your connection.",
+      "reversed": "They may be impatient or distracted. Watch for cues carefully. Affirmation: understanding space nurtures harmony."
+    }
+  },
+  {
+    "name": "Five of Swords",
+    "arcana": "Minor",
+    "upright": "Conflict, tension, or learning from challenges. Signs: stormy skies or repeated numbers 555. Affirmation: every challenge teaches and empowers you.",
+    "reversed": "Resolution, reconciliation, or letting go of grudges. Pay attention to dream messages guiding harmony.",
+    "image": "img/fiveofswords.jpeg",
+    "love": {
+      "upright": "Conflict may arise, but lessons are embedded in tension. Signs: storm clouds, disagreements, or repeated 555 sequences. Affirmation: honest communication fosters growth and resolution.",
+      "reversed": "Healing or reconciliation is underway. Pay attention to gestures, subtle apologies, or dreams. Affirmation: letting go restores harmony."
+    },
+    "finance": {
+      "upright": "Disputes or competition in financial matters may appear. Signs: rivalry, repeated patterns, or stormy symbols. Affirmation: challenges teach resilience and strategy.",
+      "reversed": "Resolution and cooperation may improve outcomes. Watch for compromise, subtle agreements, or reconciliatory signs. Affirmation: collaboration leads to stability."
+    },
+    "person": {
+      "upright": "This person may challenge your perspective or provoke reflection. Signs: disagreements, firm words, or repeated 555. Affirmation: conflict is a teacher when handled consciously.",
+      "reversed": "Healing interactions and reconciliation may occur. Observe apologies, subtle gestures, or softening energy. Affirmation: understanding deepens connection."
+    }
+  },
+  {
+    "name": "Six of Swords",
+    "arcana": "Minor",
+    "upright": "Transition, moving forward, or healing journeys. Look for boats, birds, or numbers 606 as guidance. Affirmation: change brings growth and clarity.",
+    "reversed": "Resistance to change or slow progress. Dreams or gentle nudges encourage forward movement.",
+    "image": "img/sixofswords.jpeg",
+    "love": {
+      "upright": "A relationship is moving into calmer waters or evolving. Signs: boats, rivers, or 606 sequences. Affirmation: embracing change heals and renews emotional flow.",
+      "reversed": "Resistance or fear of transition may create stagnation. Observe subtle signals. Affirmation: courage and openness guide your heart forward."
+    },
+    "finance": {
+      "upright": "Financial transitions are underway. Signs: moving water, steady progress, or repeated numbers. Affirmation: adaptability brings clarity and opportunity.",
+      "reversed": "Fear or hesitancy may slow progress. Watch for subtle cues. Affirmation: trusting the journey ensures growth."
+    },
+    "person": {
+      "upright": "This person may be moving through change or bringing guidance in transition. Signs: clear messages, calm gestures, or synchronicities. Affirmation: awareness supports harmonious connection.",
+      "reversed": "They may be hesitant or unclear in intentions. Observe carefully. Affirmation: clarity emerges with patience and insight."
+    }
+  },
+
+  {
+    "name": "Seven of Swords",
+    "arcana": "Minor",
+    "upright": "Strategy, cunning, or navigating challenges with wisdom. Watch for shadows, birds, or numbers 707. Affirmation: your cleverness helps you navigate life’s puzzles.",
+    "reversed": "Deception, mistrust, or mistakes. Dreams or signs highlight where honesty is needed.",
+    "image": "img/sevenofswords.jpeg",
+    "love": {
+      "upright": "Clever solutions or tactful communication may help you navigate relationship challenges. Signs: shadows, birds, or repeated 707. Affirmation: strategy and honesty guide your heart wisely.",
+      "reversed": "Dishonesty or hidden intentions may surface. Pay attention to subtle cues or repeated dream messages. Affirmation: clarity and integrity protect emotional bonds."
+    },
+    "finance": {
+      "upright": "Tactical planning and strategic thinking lead to progress. Signs: calculated moves, repeated numbers, or observing opportunities. Affirmation: wise choices bring financial advantage.",
+      "reversed": "Risk of deception, oversights, or missteps. Observe details carefully. Affirmation: honesty and attention prevent setbacks."
+    },
+    "person": {
+      "upright": "This person is strategic or resourceful, using wisdom to navigate situations. Signs: subtle gestures, calculated actions, or repeated 707. Affirmation: trust your insight to read intentions.",
+      "reversed": "They may hide motives or act deceptively. Observe closely. Affirmation: intuition and awareness guide safe connections."
+    }
+  },
+  {
+    "name": "Eight of Swords",
+    "arcana": "Minor",
+    "upright": "Feeling trapped, self-doubt, or restrictions. Signs: dark skies, birds in flight, or numbers 808. Affirmation: your mind holds the key to liberation.",
+    "reversed": "Breaking free, clarity, or new perspectives. Dreams and subtle signs encourage empowerment.",
+    "image": "img/eightofswords.jpeg",
+    "love": {
+      "upright": "You may feel stuck or restricted in love, but awareness brings liberation. Signs: dark skies, flight of birds, or 808 sequences. Affirmation: your choices release self-imposed limitations.",
+      "reversed": "Breaking free from doubts or old patterns. Observe signs in dreams or nature. Affirmation: courage and insight restore freedom in relationships."
+    },
+    "finance": {
+      "upright": "Financial limitations or self-doubt may cloud judgment. Signs: obstacles, repeated numbers, or dark imagery. Affirmation: strategic thinking allows you to overcome restrictions.",
+      "reversed": "Breaking free from financial stagnation. Look for subtle cues or insights guiding new approaches. Affirmation: clarity and action create opportunity."
+    },
+    "person": {
+      "upright": "This person may feel trapped or hesitant. Signs: cautious behavior, uncertainty, or repeated 808. Affirmation: patience and guidance support clarity and empowerment.",
+      "reversed": "They are breaking free from fears or limitations. Observe courage and new perspective. Affirmation: support their journey while maintaining balance."
+    }
+  },
+  {
+    "name": "Nine of Swords",
+    "arcana": "Minor",
+    "upright": "Anxiety, worry, or sleepless nights. Pay attention to dream symbols, birds, or angel numbers 909. Affirmation: facing fears illuminates your inner strength.",
+    "reversed": "Relief, confronting fears, or healing. Dreams guide you toward peace and reassurance.",
+    "image": "img/nineofswords.jpeg",
+    "love": {
+      "upright": "Worries or doubts may dominate your mind regarding love. Signs: restless nights, recurring dreams, or 909 sequences. Affirmation: courage in communication alleviates anxiety.",
+      "reversed": "Release of worry or emotional healing occurs. Observe calming signs and dreams. Affirmation: inner peace strengthens connection."
+    },
+    "finance": {
+      "upright": "Financial anxiety or fear of loss may appear. Signs: restless thoughts, repeated patterns, or subtle warnings. Affirmation: measured actions restore confidence.",
+      "reversed": "Relief or resolution of money concerns emerges. Signs: subtle synchronicities or affirming results. Affirmation: trust your strategy and intuition."
+    },
+    "person": {
+      "upright": "This person may carry worry, stress, or mental tension. Signs: anxious energy, repeated 909. Affirmation: understanding and gentle support empower them.",
+      "reversed": "They are overcoming fears or releasing stress. Observe positive change. Affirmation: patience and awareness deepen trust."
+    }
+  },
+  {
+    "name": "Ten of Swords",
+    "arcana": "Minor",
+    "upright": "Endings, release, or necessary closure. Signs: dark clouds clearing, crows, or numbers 1010. Affirmation: every ending opens space for new beginnings.",
+    "reversed": "Recovery, resilience, or unexpected help. Dreams or gentle signs guide restoration.",
+    "image": "img/tenofswords.jpeg",
+    "love": {
+      "upright": "A painful ending or closure is occurring, paving the way for renewal. Signs: dark clouds, crows, or 1010. Affirmation: release what no longer serves and embrace new love.",
+      "reversed": "Healing or reconciliation is possible. Observe gentle signs, dreams, or subtle synchronicities. Affirmation: your heart rebuilds stronger than before."
+    },
+    "finance": {
+      "upright": "Financial loss or a project ending is creating space for fresh opportunities. Signs: clearing skies, crows, or 1010. Affirmation: endings are seeds for new growth.",
+      "reversed": "Recovery or assistance is emerging. Signs: new solutions, subtle cues, or stabilizing forces. Affirmation: resilience ensures financial renewal."
+    },
+    "person": {
+      "upright": "This person may signify endings or closure in relationships or situations. Signs: decisive actions, dark clouds lifting, or 1010. Affirmation: release and clarity guide interaction.",
+      "reversed": "They are in a healing phase or offering support. Observe subtle gestures or synchronicities. Affirmation: recovery strengthens bonds."
+    }
+  },
+  {
+    "name": "Page of Swords",
+    "arcana": "Minor",
+    "upright": "Curiosity, mental agility, or new ideas. Birds, breezes, or angel numbers 121 are signs of awareness. Affirmation: your mind is active and ready to explore.",
+    "reversed": "Gossip, scattered thoughts, or misinformation. Dreams and signs guide focus and clarity.",
+    "image": "img/pageofswords.jpeg",
+    "love": {
+      "upright": "A new message or insight may illuminate your romantic path. Signs: breezes, birds, or 121 sequences. Affirmation: curiosity and honesty reveal deeper connections.",
+      "reversed": "Beware of misunderstandings or gossip. Observe subtleties in communication. Affirmation: clarity and patience protect the heart."
+    },
+    "finance": {
+      "upright": "Fresh ideas or opportunities may arise. Signs: small synchronicities, insights, or repeated numbers. Affirmation: your intellect drives practical gains.",
+      "reversed": "Scattered focus or misinformation may disrupt plans. Pay attention to details and double-check facts. Affirmation: disciplined thought restores success."
+    },
+    "person": {
+      "upright": "A youthful or curious individual brings new perspectives. Signs: active engagement, messages, or subtle hints. Affirmation: openness nurtures learning and connection.",
+      "reversed": "They may spread rumors or miscommunicate. Observe carefully. Affirmation: discernment maintains clarity."
+    }
+  },
+  {
+    "name": "Knight of Swords",
+    "arcana": "Minor",
+    "upright": "Action, determination, and pursuit of goals. Look for storm clouds clearing or birds in flight as signs. Affirmation: your courage propels you forward.",
+    "reversed": "Recklessness, impulsiveness, or conflict. Dreams and subtle messages encourage careful planning.",
+    "image": "img/knightsofsword.jpeg",
+    "love": {
+      "upright": "Rapid developments or decisive actions characterize your romantic path. Signs: swift winds, flight of birds. Affirmation: bravery and clear intention guide love.",
+      "reversed": "Impulsive or hasty behavior may create tension. Observe actions and reflect before acting. Affirmation: patience balances passion."
+    },
+    "finance": {
+      "upright": "Fast-moving opportunities or decisive actions may advance financial goals. Signs: swift changes, clearing skies, or synchronicities. Affirmation: courage and strategy drive progress.",
+      "reversed": "Recklessness or impatience may disrupt plans. Observe risks and consider timing. Affirmation: thoughtful action ensures sustainable success."
+    },
+    "person": {
+      "upright": "This person acts decisively and with confidence. Signs: strong energy, swift movement, or repeated cues. Affirmation: trust their initiative while remaining aware.",
+      "reversed": "They may be impulsive or hasty. Observe and maintain healthy boundaries. Affirmation: discernment ensures safety and clarity."
+    }
+  },
+  {
+    "name": "Queen of Swords",
+    "arcana": "Minor",
+    "upright": "Intellect, independence, and clear communication. Birds, sharp winds, or numbers 131 guide your decisions. Affirmation: your clarity and insight empower yourself and others.",
+    "reversed": "Coldness, bitterness, or misunderstanding. Dreams highlight emotional balance and honest expression.",
+    "image": "img/queenofswords.jpeg",
+    "love": {
+      "upright": "Clear communication, honesty, and independence bring balance in relationships. Signs: sharp winds, observant birds, or 131. Affirmation: clarity strengthens emotional bonds.",
+      "reversed": "Coldness, emotional detachment, or miscommunication may appear. Observe subtle cues and practice empathy. Affirmation: honesty and openness restore harmony."
+    },
+    "finance": {
+      "upright": "Analytical thinking and strategic decisions empower financial success. Signs: sharp insights, repeated patterns, or birds in flight. Affirmation: your intellect creates abundance.",
+      "reversed": "Overly critical or detached thinking may hinder progress. Pay attention to balance and details. Affirmation: practical clarity nurtures growth."
+    },
+    "person": {
+      "upright": "A sharp, independent, and insightful person is present. Signs: observant actions, thoughtful words, 131 sequences. Affirmation: their guidance supports intelligent choices.",
+      "reversed": "They may be overly critical or cold. Observe carefully. Affirmation: discernment maintains healthy boundaries."
+    }
+  },
+  {
+    "name": "King of Swords",
+    "arcana": "Minor",
+    "upright": "Authority, strategy, and mental mastery. Signs: birds soaring, clear skies, or angel numbers 141. Affirmation: your intellect and wisdom lead the way.",
+    "reversed": "Abuse of power, manipulation, or rigidity. Dreams or subtle messages guide ethical choices.",
+    "image": "img/kingofsword.jpeg",
+    "love": {
+      "upright": "A mature, strategic, and clear-headed approach strengthens relationships. Signs: clarity, steady guidance, or 141. Affirmation: wisdom and fairness cultivate trust.",
+      "reversed": "Manipulation, rigidity, or control may create tension. Observe carefully. Affirmation: ethical clarity restores harmony."
+    },
+    "finance": {
+      "upright": "Strategic planning, authority, and disciplined thinking bring financial mastery. Signs: clear skies, decisive actions, or repeated cues. Affirmation: intellect and strategy ensure stability.",
+      "reversed": "Abuse of authority or rigid thinking may block progress. Observe and adapt. Affirmation: flexibility and integrity ensure growth."
+    },
+    "person": {
+      "upright": "A wise, experienced, and strategic individual is present. Signs: decisive actions, mental clarity, 141 sequences. Affirmation: their guidance supports fair and insightful choices.",
+      "reversed": "They may misuse power or act manipulatively. Observe actions. Affirmation: awareness and discernment protect your path."
+    }
+  },
+  
+  {
+    "name": "Ace of Pentacles",
+    "arcana": "Minor",
+    "upright": "New financial opportunities, prosperity, and abundance. Watch for coins, birds, or angel numbers 111 as signs of growth. Affirmation: you are ready to manifest your material and spiritual goals.",
+    "reversed": "Missed opportunities, delays, or lack of focus. Dreams or subtle messages guide you toward clarity and action.",
+    "image": "img/aceofpentacles.jpeg",
+    "love": {
+      "upright": "A fresh start in relationships, offering stability and emotional security. Signs: coins, fluttering birds, or 111. Affirmation: you attract love that nourishes and uplifts.",
+      "reversed": "Potential missed opportunities or uncertainty in love. Watch for repeated dream signs or subtle cues. Affirmation: clarity and attention open the heart to the right connections."
+    },
+    "finance": {
+      "upright": "New ventures, investments, or financial opportunities appear. Signs: shiny coins, birds, or 111 sequences. Affirmation: your actions manifest prosperity.",
+      "reversed": "Delays, missed opportunities, or lack of planning may hinder growth. Affirmation: careful attention and clarity attract abundance."
+    },
+    "person": {
+      "upright": "Represents reliability, opportunity, and grounded energy. Signs: steady actions, coins, or 111. Affirmation: their guidance or influence supports growth.",
+      "reversed": "They may be unreliable or distracted. Observe carefully. Affirmation: discernment ensures safe collaboration or connection."
+    }
+  },
+  {
+    "name": "Two of Pentacles",
+    "arcana": "Minor",
+    "upright": "Balance, adaptability, and managing multiple priorities. Signs: spinning coins, flowing rivers, or angel numbers 202. Affirmation: your flexibility empowers you to succeed.",
+    "reversed": "Overwhelm, poor planning, or imbalance. Pay attention to dream guidance and repeated signs to restore harmony.",
+    "image": "img/twoofpentacles.jpeg",
+    "love": {
+      "upright": "Harmonizing love and life, finding rhythm in relationships. Signs: flowing rivers, balancing coins, or 202. Affirmation: adaptability creates emotional harmony.",
+      "reversed": "Overstretching or neglecting love may create tension. Affirmation: prioritize balance to nurture the heart."
+    },
+    "finance": {
+      "upright": "Skillfully juggling finances or work projects. Signs: spinning coins, flowing currents, or 202 sequences. Affirmation: flexibility brings abundance.",
+      "reversed": "Imbalance or neglect can hinder financial growth. Affirmation: mindfulness restores stability."
+    },
+    "person": {
+      "upright": "Adaptable, resourceful, and skillful in balancing priorities. Signs: flowing actions, repeated 202. Affirmation: their presence helps create equilibrium.",
+      "reversed": "They may be distracted or overextended. Affirmation: clear boundaries maintain harmony."
+    }
+  },
+  {
+    "name": "Three of Pentacles",
+    "arcana": "Minor",
+    "upright": "Teamwork, collaboration, and recognition. Birds in groups or fluttering butterflies may appear as signs. Affirmation: your contributions are valued and make a difference.",
+    "reversed": "Lack of cooperation, misunderstandings, or underappreciation. Dreams or signs guide you to communicate and collaborate effectively.",
+    "image": "img/threeofpentacles.jpeg",
+    "love": {
+      "upright": "Supportive partnerships, working together with harmony. Signs: shared tasks, teamwork, or birds in groups. Affirmation: collaboration strengthens bonds.",
+      "reversed": "Miscommunication or unbalanced effort may create tension. Affirmation: honest dialogue nurtures relationships."
+    },
+    "finance": {
+      "upright": "Recognition in work, progress through teamwork, or mentorship. Signs: cooperative efforts, coins, or butterflies. Affirmation: your contributions are appreciated and rewarded.",
+      "reversed": "Conflict, overlooked efforts, or poor collaboration. Affirmation: clarity and communication improve outcomes."
+    },
+    "person": {
+      "upright": "Represents skilled, cooperative, and reliable individuals. Signs: teamwork, collaborative actions, or butterflies. Affirmation: their influence helps bring projects or ideas to fruition.",
+      "reversed": "Could be uncooperative or undervalued. Affirmation: discernment ensures productive connections."
+    }
+  },
+  {
+    "name": "Four of Pentacles",
+    "arcana": "Minor",
+    "upright": "Stability, saving, and security. Look for grounded signs like trees, coins, or numbers 444. Affirmation: you are building a strong foundation for your future.",
+    "reversed": "Possessiveness, fear of loss, or stagnation. Dreams or subtle signs encourage letting go and embracing abundance.",
+    "image": "img/fourofpentacles.jpeg",
+    "love": {
+      "upright": "Security and comfort in relationships. Signs: protective gestures, trees, or 444. Affirmation: your love is grounded and enduring.",
+      "reversed": "Holding on too tightly may block emotional growth. Affirmation: openness brings trust and intimacy."
+    },
+    "finance": {
+      "upright": "Financial stability, saving, or cautious investments. Signs: solid coins, trees, or 444. Affirmation: your foundation ensures long-term security.",
+      "reversed": "Stubborn attachment to resources, fear of risk. Affirmation: balanced decisions invite prosperity."
+    },
+    "person": {
+      "upright": "Reliable, disciplined, and security-focused. Signs: grounded actions, 444 sequences. Affirmation: they offer stability and practical guidance.",
+      "reversed": "Rigid or overly possessive. Affirmation: discernment ensures healthy boundaries."
+    }
+  },
+  {
+    "name": "Five of Pentacles",
+    "arcana": "Minor",
+    "upright": "Hardship, learning through challenges, and empathy. Watch for falling leaves, shadows, or angel numbers 555. Affirmation: even in difficulty, your resilience and kindness shine.",
+    "reversed": "Recovery, support, or finding help. Dreams or signs remind you that assistance and opportunities are present.",
+    "image": "img/fiveofpentacles.jpeg",
+    "love": {
+      "upright": "Struggles in relationships, needing empathy and support. Signs: shadows, falling leaves, 555. Affirmation: even in hardship, love and understanding prevail.",
+      "reversed": "Healing, reconnecting, or receiving support. Affirmation: guidance and help are near."
+    },
+    "finance": {
+      "upright": "Financial difficulties or temporary losses. Signs: falling coins, shadows, or 555. Affirmation: challenges teach resilience and planning.",
+      "reversed": "Recovery, assistance, or renewed opportunities. Affirmation: support is available if sought wisely."
+    },
+    "person": {
+      "upright": "Represents someone enduring hardship but learning empathy and perseverance. Signs: 555, grounded trials. Affirmation: their experience may offer guidance.",
+      "reversed": "They are recovering or offering support. Affirmation: their renewed energy brings hope."
+    }
+  },
+
+  
+  {
+    "name": "Six of Pentacles",
+    "arcana": "Minor",
+    "upright": "Generosity, sharing, and receiving support. Signs: hands exchanging coins, birds, or angel numbers 606. Affirmation: you are both a giver and receiver of abundance.",
+    "reversed": "Inequality, selfishness, or imbalance. Dreams or subtle signs guide fair and mindful actions.",
+    "image": "img/sixofpentacles.jpeg",
+    "love": {
+      "upright": "Mutual support and fairness in love. Signs: giving gestures, 606, birds. Affirmation: balanced reciprocity strengthens relationships.",
+      "reversed": "Imbalance or one-sided effort. Affirmation: clarity and honest exchange restore harmony."
+    },
+    "finance": {
+      "upright": "Financial assistance, generosity, or receiving help. Signs: coins exchanged, 606. Affirmation: generosity creates abundance in both giving and receiving.",
+      "reversed": "Exploitation or unfair financial situations. Affirmation: mindful and ethical choices restore balance."
+    },
+    "person": {
+      "upright": "Someone charitable, supportive, or helpful. Signs: giving hands, 606. Affirmation: their guidance uplifts and balances energy.",
+      "reversed": "Could be selfish or manipulative. Affirmation: discernment ensures healthy interactions."
+    }
+  },
+  {
+    "name": "Seven of Pentacles",
+    "arcana": "Minor",
+    "upright": "Patience, long-term planning, and assessment. Look for growing plants, butterflies, or numbers 707 as signs. Affirmation: your steady efforts yield fruitful rewards.",
+    "reversed": "Impatience, delays, or frustration. Dreams and subtle guidance encourage reflection and perseverance.",
+    "image": "img/sevenofpentacles.jpeg",
+    "love": {
+      "upright": "Assessing relationships, evaluating growth and potential. Signs: blooming plants, butterflies, 707. Affirmation: patience nurtures lasting love.",
+      "reversed": "Frustration or lack of progress in partnerships. Affirmation: reflection and steady effort bring clarity."
+    },
+    "finance": {
+      "upright": "Long-term investments, gradual progress, and reward. Signs: growing plants, 707. Affirmation: careful planning leads to abundance.",
+      "reversed": "Delayed returns or impatience. Affirmation: persistence ensures success over time."
+    },
+    "person": {
+      "upright": "Practical, diligent, and patient. Signs: 707, nurturing actions. Affirmation: their steadiness contributes to success.",
+      "reversed": "Restless or impulsive tendencies. Affirmation: awareness encourages perseverance and reflection."
+    }
+  },
+  {
+    "name": "Eight of Pentacles",
+    "arcana": "Minor",
+    "upright": "Skill development, dedication, and mastery. Birds, focused animals, or angel numbers 808 may appear as signs. Affirmation: your dedication leads to excellence.",
+    "reversed": "Neglect, lack of focus, or incomplete work. Dreams guide you toward disciplined and mindful action.",
+    "image": "img/eightofpentacles.jpeg",
+    "love": {
+      "upright": "Investing effort in love and emotional growth. Signs: focused actions, 808, birds. Affirmation: dedication deepens connection.",
+      "reversed": "Neglect or inattention to relationship needs. Affirmation: mindfulness strengthens bonds."
+    },
+    "finance": {
+      "upright": "Mastery, hard work, and honing skills. Signs: 808, focused work, steady growth. Affirmation: diligence produces rewards.",
+      "reversed": "Distraction, lack of discipline, or incomplete efforts. Affirmation: consistent focus restores progress."
+    },
+    "person": {
+      "upright": "Skilled, disciplined, and hardworking. Signs: 808, patient effort. Affirmation: their focus inspires and sustains success.",
+      "reversed": "They may be careless or inconsistent. Affirmation: mindful guidance brings steadiness."
+    }
+  },
+  {
+    "name": "Nine of Pentacles",
+    "arcana": "Minor",
+    "upright": "Self-sufficiency, achievement, and luxury. Signs: flourishing gardens, butterflies, or numbers 909. Affirmation: your hard work creates abundance and independence.",
+    "reversed": "Dependence, overwork, or material imbalance. Dreams or subtle signs encourage self-care and mindful living.",
+    "image": "img/nineofpentacles.jpeg",
+    "love": {
+      "upright": "Independence and confidence in love. Signs: flourishing gardens, 909, butterflies. Affirmation: self-sufficiency enhances connection and harmony.",
+      "reversed": "Dependence or neglecting self-care in relationships. Affirmation: balance nurtures both personal and partnership growth."
+    },
+    "finance": {
+      "upright": "Financial independence, success, and security. Signs: 909, flourishing wealth. Affirmation: your efforts produce abundance.",
+      "reversed": "Overworking or material imbalance. Affirmation: mindful management preserves prosperity."
+    },
+    "person": {
+      "upright": "Someone accomplished, confident, and independent. Signs: 909, abundant presence. Affirmation: their guidance or example inspires self-reliance.",
+      "reversed": "May be dependent or overambitious. Affirmation: balance ensures healthy influence."
+    }
+  },
+  {
+    "name": "Ten of Pentacles",
+    "arcana": "Minor",
+    "upright": "Legacy, family prosperity, and stability. Look for home, birds, or angel numbers 1010 as signs. Affirmation: your foundation brings security and joy for generations.",
+    "reversed": "Family conflicts, instability, or financial stress. Dreams or signs guide you to restore harmony and balance.",
+    "image": "img/tenofpentacles.jpeg",
+    "love": {
+      "upright": "Enduring family love, strong partnerships, and generational support. Signs: home, birds, 1010. Affirmation: stability and commitment enrich relationships.",
+      "reversed": "Disputes or tension within family or love life. Affirmation: understanding and attention restore harmony."
+    },
+    "finance": {
+      "upright": "Financial security, inheritance, or long-term prosperity. Signs: 1010, flourishing assets. Affirmation: careful stewardship ensures lasting abundance.",
+      "reversed": "Instability or financial strain. Affirmation: mindful planning restores balance and legacy."
+    },
+    "person": {
+      "upright": "Wise, accomplished, and responsible, offering stability. Signs: 1010, grounded actions. Affirmation: their presence secures and supports others.",
+      "reversed": "Could be rigid, controlling, or facing stress. Affirmation: awareness and fairness restore harmony."
+    }
+  },
+
+  
+  {
+    "name": "Page of Pentacles",
+    "arcana": "Minor",
+    "upright": "New opportunities in learning, career, or finances. Signs: birds, plants, or angel numbers 121. Affirmation: your curiosity and effort open doors.",
+    "reversed": "Lack of focus, missed chances, or inexperience. Dreams guide you to harness discipline and curiosity.",
+    "image": "img/pageofpentacles.jpeg",
+    "love": {
+      "upright": "Fresh starts in romance, learning about yourself or your partner. Signs: 121, playful gestures, birds. Affirmation: openness and curiosity deepen connections.",
+      "reversed": "Immaturity or lack of clarity in relationships. Affirmation: conscious effort brings emotional growth."
+    },
+    "finance": {
+      "upright": "Educational pursuits, new skills, or early financial opportunities. Signs: 121, plants growing. Affirmation: learning and effort lead to abundance.",
+      "reversed": "Missed opportunities or poor planning. Affirmation: focus and discipline unlock potential."
+    },
+    "person": {
+      "upright": "Someone curious, studious, or eager to grow. Signs: 121, attentive presence. Affirmation: their energy inspires learning and progress.",
+      "reversed": "Immature, scattered, or unreliable. Affirmation: guidance and structure restore focus."
+    }
+  },
+  {
+    "name": "Knight of Pentacles",
+    "arcana": "Minor",
+    "upright": "Hard work, reliability, and persistence. Watch for steady animals, birds, or numbers 131 as signs. Affirmation: your consistency builds lasting success.",
+    "reversed": "Stubbornness, slow progress, or over-caution. Dreams or signs guide flexibility and practical action.",
+    "image": "img/knightsofpentacles.jpeg",
+    "love": {
+      "upright": "Steadfastness and loyalty in romance. Signs: 131, reliable actions. Affirmation: patience and persistence deepen bonds.",
+      "reversed": "Overcautious or resistant to change. Affirmation: balance and openness strengthen love."
+    },
+    "finance": {
+      "upright": "Consistent effort, diligent work, and gradual growth. Signs: 131, steady progress. Affirmation: reliability produces lasting rewards.",
+      "reversed": "Rigid habits or slow results. Affirmation: adaptability ensures sustained success."
+    },
+    "person": {
+      "upright": "Dependable, hardworking, and trustworthy. Signs: 131, steady presence. Affirmation: their dedication inspires others.",
+      "reversed": "Stubborn or inflexible. Affirmation: conscious awareness promotes balance and productivity."
+    }
+  },
+  {
+    "name": "Queen of Pentacles",
+    "arcana": "Minor",
+    "upright": "Nurturing, resourcefulness, and comfort. Signs: gardens, birds, or angel numbers 141. Affirmation: your care and practicality create abundance around you.",
+    "reversed": "Overwhelm, neglect, or financial stress. Dreams or subtle messages encourage balance and self-care.",
+    "image": "img/queenofpentacles.jpeg",
+    "love": {
+      "upright": "Supportive, loving, and nurturing in relationships. Signs: 141, attentive gestures. Affirmation: empathy and practicality enhance connections.",
+      "reversed": "Neglect or imbalance in love. Affirmation: mindful care restores harmony and emotional warmth."
+    },
+    "finance": {
+      "upright": "Resourcefulness, financial management, and growth. Signs: 141, flourishing gardens. Affirmation: practical choices cultivate prosperity.",
+      "reversed": "Overextension or mismanagement. Affirmation: balance and mindfulness bring stability."
+    },
+    "person": {
+      "upright": "Someone nurturing, wise, and practical. Signs: 141, grounded energy. Affirmation: their guidance brings stability and abundance.",
+      "reversed": "Overwhelmed, controlling, or neglectful. Affirmation: self-awareness restores balance and effectiveness."
+    }
+  },
+  {
+    "name": "King of Pentacles",
+    "arcana": "Minor",
+    "upright": "Financial mastery, stability, and leadership. Look for birds, coins, or numbers 151 as signs. Affirmation: your expertise empowers yourself and those you care for.",
+    "reversed": "Greed, rigidity, or misuse of resources. Dreams and subtle guidance encourage responsible and mindful choices.",
+    "image": "img/kingofpentacles.jpeg",
+    "love": {
+      "upright": "A stable, dependable, and generous partner. Signs: 151, grounded gestures. Affirmation: your leadership nurtures lasting love.",
+      "reversed": "Overly controlling or material-focused. Affirmation: conscious generosity strengthens relationships."
+    },
+    "finance": {
+      "upright": "Wealth, security, and responsible leadership. Signs: 151, flourishing coins. Affirmation: mastery of resources creates long-term success.",
+      "reversed": "Financial misuse or rigidity. Affirmation: mindful stewardship restores balance and growth."
+    },
+    "person": {
+      "upright": "Someone accomplished, influential, and reliable. Signs: 151, solid presence. Affirmation: their leadership uplifts and protects.",
+      "reversed": "Could be greedy, rigid, or overly dominant. Affirmation: self-awareness and fairness restore harmony."
+    }
+  }
+]

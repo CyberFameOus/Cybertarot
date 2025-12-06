@@ -1,0 +1,211 @@
+/* ===============================
+   Global Styles
+=============================== */
+body {
+  font-family: 'Roboto', sans-serif;
+  background: radial-gradient(circle at center, #59056e, #000000, #222);
+  color: #e5d9f2;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* ===============================
+   Hero Section
+=============================== */
+.hero {
+  padding: 2rem;
+  background: rgba(0, 0, 0, 0.7);
+  position: relative;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #fff;
+  text-shadow: 0 0 10px #b94cf5, 0 0 20px #ff66ff;
+}
+
+/* ===============================
+   Hamburger Menu
+=============================== */
+.hamburger {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #fff;
+}
+
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: -250px;
+  width: 220px;
+  height: 100%;
+  background: rgba(20, 20, 20, 0.95);
+  transition: 0.3s;
+  padding-top: 3rem;
+  z-index: 1000;
+}
+
+.side-menu.open {
+  right: 0;
+}
+
+.side-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.side-menu ul li {
+  margin: 20px 0;
+}
+
+.side-menu ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* ===============================
+   Hero CTA
+=============================== */
+.hero-cta {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-cta input,
+.hero-cta select,
+.hero-cta button {
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+
+.hero-cta button {
+  background: linear-gradient(45deg, #b94cf5, #ff66ff);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-cta button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff66ff;
+}
+
+/* ===============================
+   Reading Section
+=============================== */
+#readingSection {
+  padding: 2rem;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Tarot Card Spread */
+#cardSpread {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 1rem;
+}
+
+.tarot-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tarot-card img {
+  width: 100px;
+  height: auto;
+  border-radius: 10px;
+  margin: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+  transition: transform 0.25s ease;
+}
+
+.tarot-card img:hover {
+  transform: scale(1.08) rotate(2deg);
+}
+
+.tarot-card p {
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+/* Reading Text */
+#readingText {
+  max-width: 600px;
+  margin: 1rem auto;
+  text-align: left;
+  line-height: 1.4rem;
+}
+
+#readingText h3 {
+  margin-bottom: 0.5rem;
+}
+
+#readingText p {
+  margin-bottom: 0.8rem;
+}
+
+/* ===============================
+   Footer
+=============================== */
+.site-footer {
+  margin-top: 3rem;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.8);
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.social-links a {
+  color: #b94cf5;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   Responsive
+=============================== */
+@media (max-width: 600px) {
+  .hero-cta {
+    max-width: 90%;
+  }
+
+  .tarot-card img {
+    width: 80px;
+  }
+
+  #readingText {
+    max-width: 90%;
+  }
+}
